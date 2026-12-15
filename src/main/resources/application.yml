@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        # Bật endpoint 'loggers' để hỗ trợ đổi Log Level động không cần restart
+        include: health,info,loggers
